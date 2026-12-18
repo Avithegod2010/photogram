@@ -2,9 +2,9 @@
 
 <h1>Photogram</h1>
 
-<p><strong>Back up photos and videos through your own Telegram account.</strong></p>
+<p><strong>Back up Android photos and videos to your Telegram Saved Messages, then verify a sample restore.</strong></p>
 
-<p><strong><a href="#build-it">🛠️ Build from source</a></strong> · <a href="#how-it-works">📷 How backup works</a> · <a href="https://github.com/Avithegod2010/photogram/releases/tag/v0.55.0">Release notes</a></p>
+<p><strong><a href="#build-it">🛠️ Build from source</a></strong> · <a href="#how-it-works">📷 How backup works</a> · <a href="https://github.com/Avithegod2010/photogram/releases/tag/v0.55.0">v0.55.0 release notes (no APK)</a></p>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="readme-hero.png" />
